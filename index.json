@@ -1,1 +1,11 @@
-[]
+{
+  "licencas": [
+    {
+      "chave": "5AH7W-7I0Z8-L6OSGC-FLX",
+      "plano": "Orbit Flex",
+      "plataforma": "Orbit",
+      "jogo": "Pinocontryball",
+      "ativa": true
+    }
+  ]
+}
